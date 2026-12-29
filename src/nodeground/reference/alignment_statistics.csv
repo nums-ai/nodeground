@@ -1,0 +1,52 @@
+dataset,num_features,feature_sample_rows,feature_sample_entries,feature_sample_nonfinite_entries,feature_nonzero_fraction,feature_binary_fraction,feature_representation,feature_row_seed,feature_similarity_auc,feature_auc_same_pairs,feature_auc_different_pairs,feature_auc_seed,feature_auc_sampling,feature_auc_balanced_same_classes,feature_auc_balanced_different_class_pairs,feature_auc_eligible_nodes,feature_nonfinite_rows,feature_zero_norm_rows
+actor,932,4096,3817472,0,0.00581169947,1,Binary-like,1987389444,0.5027970312,20000,20000,1969214881,with replacement across pairs; distinct nodes within same-label pairs,5,10,7600,0,0
+amazon_computer,767,4096,3141632,0,0.342585637,1,Binary-like,3253922545,0.5417611475,20000,20000,3848888993,with replacement across pairs; distinct nodes within same-label pairs,10,45,13752,0,0
+amazon_photo,745,4096,3051520,0,0.3442294332,1,Binary-like,2116299935,0.5663651662,20000,20000,2885391515,with replacement across pairs; distinct nodes within same-label pairs,8,28,7650,0,0
+amazon_ratings,300,4096,1228800,0,1,0,Dense cont.,386260904,0.5018775813,20000,20000,3575705376,with replacement across pairs; distinct nodes within same-label pairs,5,10,24492,0,0
+amherst41,1193,2235,2666355,0,0.005029337804,1,Binary-like,3655432886,0.5002405813,20000,20000,4129322270,with replacement across pairs; distinct nodes within same-label pairs,2,1,2032,0,0
+artnet-exp,75,4096,307200,0,0.7116048177,0.37015625,Mixed/sparse,1009688494,0.5209582612,20000,20000,2515612801,with replacement across pairs; distinct nodes within same-label pairs,2,1,50405,0,0
+blogcatalog,8189,4096,33542144,0,0.008608245197,1,Binary-like,2822250937,0.6518921775,20000,20000,2366877995,with replacement across pairs; distinct nodes within same-label pairs,6,15,5196,0,0
+chameleon,2325,890,2069250,0,0.004785791954,1,Binary-like,1184784189,0.5157921937,20000,20000,3853336016,with replacement across pairs; distinct nodes within same-label pairs,5,10,796,0,94
+citation_citeseer,602,4096,2465792,0,0.007619864125,1,Binary-like,1136219844,0.5904488325,20000,20000,3134108955,with replacement across pairs; distinct nodes within same-label pairs,6,15,4141,0,89
+citeseer,3703,3327,12319881,0,0.008536202582,1,Binary-like,2753828361,0.6062278562,20000,20000,4056809223,with replacement across pairs; distinct nodes within same-label pairs,6,15,3312,0,15
+city-reviews,204,4096,835584,0,0.1099446615,0.9348096661,Mixed/sparse,515659036,0.53550706,20000,20000,3912907546,with replacement across pairs; distinct nodes within same-label pairs,2,1,138879,0,0
+coauthor_cs,6805,4096,27873280,0,0.008705434021,1,Binary-like,1287635992,0.8427119813,20000,20000,225241515,with replacement across pairs; distinct nodes within same-label pairs,15,105,18333,0,0
+coauthor_physics,8415,4096,34467840,0,0.003918029096,1,Binary-like,2139696535,0.762197055,20000,20000,232652327,with replacement across pairs; distinct nodes within same-label pairs,5,10,34493,0,0
+cora,1433,2708,3880564,0,0.01268269252,1,Binary-like,3059583938,0.6121418975,20000,20000,2454369991,with replacement across pairs; distinct nodes within same-label pairs,7,21,2708,0,0
+cora_ml,2879,2995,8622605,0,0.01753194075,1,Binary-like,3440402352,0.6163674662,20000,20000,3725864130,with replacement across pairs; distinct nodes within same-label pairs,7,21,2995,0,0
+cornell,1703,183,311649,0,0.05531864373,1,Binary-like,1186299426,0.6304843025,20000,20000,1894364915,with replacement across pairs; distinct nodes within same-label pairs,5,10,183,0,0
+cornell5,4735,4096,19394560,0,0.001267159451,1,Binary-like,1399873277,0.5046402612,20000,20000,2948245734,with replacement across pairs; distinct nodes within same-label pairs,2,1,16822,0,0
+dblp,1639,4096,6713344,0,0.003179190579,1,Binary-like,2208078561,0.5323714987,20000,20000,995781618,with replacement across pairs; distinct nodes within same-label pairs,4,6,17652,0,64
+deezer,128,4096,524288,0,1,0,Dense cont.,3205634862,0.505914215,20000,20000,4103748547,with replacement across pairs; distinct nodes within same-label pairs,2,1,28281,0,0
+elliptic_bitcoin,165,4096,675840,0,1,0,Dense cont.,3429521850,0.6171208763,20000,20000,2692323488,with replacement across pairs; distinct nodes within same-label pairs,2,1,46564,0,0
+facebook_large,4714,4096,19308544,0,0.002963869259,1,Binary-like,1491197112,0.54774727,20000,20000,1556324937,with replacement across pairs; distinct nodes within same-label pairs,4,6,22470,0,0
+flickr,500,4096,2048000,0,0.4625512695,0.7971655273,Mixed/sparse,2923053148,0.5107061712,20000,20000,859351441,with replacement across pairs; distinct nodes within same-label pairs,7,21,89249,0,1
+full_cora,8710,4096,35676160,0,0.006491870201,1,Binary-like,2239365685,0.6621143863,20000,20000,1373212917,with replacement across pairs; distinct nodes within same-label pairs,70,2415,19793,0,0
+genius,12,4096,49152,0,0.1278686523,0.9036458333,Mixed/sparse,2178884234,0.5368425663,20000,20000,2911558760,with replacement across pairs; distinct nodes within same-label pairs,2,1,284793,0,137168
+johnshopkins55,2406,4096,9854976,0,0.002493765586,1,Binary-like,3731671624,0.5037068425,20000,20000,2393313891,with replacement across pairs; distinct nodes within same-label pairs,2,1,4762,0,0
+la,37,4096,151552,0,0.3212758657,0.7700525232,Mixed/sparse,2911176835,0.5249215475,20000,20000,3856670604,with replacement across pairs; distinct nodes within same-label pairs,10,45,240587,0,0
+lastfm_asia,7842,4096,32120832,0,0.05043904218,1,Binary-like,2551578829,0.6061056763,20000,20000,1362833903,with replacement across pairs; distinct nodes within same-label pairs,18,153,7451,0,173
+london,37,4096,151552,0,0.3169935072,0.7799567145,Mixed/sparse,49352843,0.5394226162,20000,20000,2934522484,with replacement across pairs; distinct nodes within same-label pairs,10,45,568795,0,0
+ogbn_arxiv,128,4096,524288,0,0.9999980927,1.907348633e-06,Dense cont.,2196174691,0.6284756075,20000,20000,2868045244,with replacement across pairs; distinct nodes within same-label pairs,40,780,169343,0,0
+paris,37,4096,151552,0,0.3262708509,0.7630846178,Mixed/sparse,2925659241,0.50715595,20000,20000,1227632964,with replacement across pairs; distinct nodes within same-label pairs,10,45,114127,0,0
+penn94,4814,4096,19718144,0,0.001246364769,1,Binary-like,4099059459,0.502422565,20000,20000,2787110614,with replacement across pairs; distinct nodes within same-label pairs,2,1,38815,0,0
+pubmed,500,4096,2048000,0,0.1007880859,0.8992119141,Mixed/sparse,661854422,0.6388175213,20000,20000,3363432020,with replacement across pairs; distinct nodes within same-label pairs,3,3,19717,0,0
+reed98,745,962,716690,0,0.008053691275,1,Binary-like,1720164194,0.5061554575,20000,20000,2104738042,with replacement across pairs; distinct nodes within same-label pairs,2,1,865,0,0
+shanghai,37,4096,151552,0,0.3139648438,0.7835990287,Mixed/sparse,1913351751,0.57152062,20000,20000,2811362814,with replacement across pairs; distinct nodes within same-label pairs,10,45,183917,0,0
+squirrel,2089,2223,4643847,0,0.006994416483,1,Binary-like,3265833462,0.5129468625,20000,20000,278923310,with replacement across pairs; distinct nodes within same-label pairs,5,10,2110,0,113
+tag_bookchild,3072,4096,12582912,0,0.9999999205,7.94728597e-08,Dense cont.,3647910161,0.7009981225,20000,20000,2435645222,with replacement across pairs; distinct nodes within same-label pairs,24,276,76875,0,0
+tag_bookhis,3072,4096,12582912,0,0.9999999205,7.94728597e-08,Dense cont.,3363822842,0.661542705,20000,20000,1141592121,with replacement across pairs; distinct nodes within same-label pairs,12,66,41551,0,0
+tag_citeseer,3072,3186,9787392,0,1,0,Dense cont.,3687029371,0.7079279462,20000,20000,3777113777,with replacement across pairs; distinct nodes within same-label pairs,6,15,3186,0,0
+tag_cora,3072,2708,8318976,0,0.9999998798,1.202071024e-07,Dense cont.,3586737584,0.7365340237,20000,20000,438137509,with replacement across pairs; distinct nodes within same-label pairs,7,21,2708,0,0
+tag_cornell,3072,191,586752,0,1,0,Dense cont.,1829138841,0.7356199862,20000,20000,4012688973,with replacement across pairs; distinct nodes within same-label pairs,5,10,191,0,0
+tag_pubmed,3072,4096,12582912,0,1,0,Dense cont.,1432078044,0.6902210663,20000,20000,3293897350,with replacement across pairs; distinct nodes within same-label pairs,3,3,19717,0,0
+tag_sportsfit,3072,4096,12582912,0,1,0,Dense cont.,421244854,0.792051835,20000,20000,1906133340,with replacement across pairs; distinct nodes within same-label pairs,13,78,173055,0,0
+tag_texas,3072,187,574464,0,1,0,Dense cont.,2585999530,0.7786538238,20000,20000,885582646,with replacement across pairs; distinct nodes within same-label pairs,4,6,186,0,0
+tag_washington,3072,229,703488,0,1,0,Dense cont.,3396487317,0.6829099638,20000,20000,53945297,with replacement across pairs; distinct nodes within same-label pairs,5,10,229,0,0
+tag_wikics,3072,4096,12582912,0,0.9999997616,2.384185791e-07,Dense cont.,2532422138,0.750956155,20000,20000,2953363402,with replacement across pairs; distinct nodes within same-label pairs,10,45,11701,0,0
+tag_wisconsin,3072,265,814080,0,1,0,Dense cont.,1410661158,0.7214093325,20000,20000,1606611674,with replacement across pairs; distinct nodes within same-label pairs,5,10,265,0,0
+texas,1703,183,311649,0,0.04898459485,1,Binary-like,1071013369,0.6457795487,20000,20000,1723254568,with replacement across pairs; distinct nodes within same-label pairs,4,6,182,0,0
+tolokers-2,19,4096,77824,0,0.667917352,0.5080437911,Mixed/sparse,531404873,0.5131005125,20000,20000,2481914705,with replacement across pairs; distinct nodes within same-label pairs,2,1,11758,0,0
+wiki,4973,2405,11960065,0,0.1301493763,0.8698506237,Mixed/sparse,1462880650,0.80502819,20000,20000,3904348553,with replacement across pairs; distinct nodes within same-label pairs,17,136,2317,0,88
+wiki_cs,300,4096,1228800,0,1,0,Dense cont.,3241732633,0.6497079862,20000,20000,2051264903,with replacement across pairs; distinct nodes within same-label pairs,10,45,11700,0,1
+wisconsin,1703,251,427453,0,0.05627987171,1,Binary-like,3243396295,0.705117465,20000,20000,2737042723,with replacement across pairs; distinct nodes within same-label pairs,5,10,251,0,0

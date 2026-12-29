@@ -1,0 +1,90 @@
+{
+  "methods": {
+    "gcn": {
+      "predictor_max_epochs": 3,
+      "predictor_patience": 2
+    },
+    "sgformer": {
+      "predictor_max_epochs": 3,
+      "predictor_patience": 2
+    },
+    "nodeformer": {
+      "predictor_max_epochs": 3,
+      "predictor_patience": 2
+    },
+    "polynormer": {
+      "predictor_max_epochs": 3,
+      "predictor_patience": 2,
+      "polynormer_local_epochs": 1
+    },
+    "nagphormer": {
+      "predictor_max_epochs": 3,
+      "predictor_patience": 2
+    }
+  },
+  "search_spaces": {
+    "gcn": {
+      "predictor_max_epochs": {
+        "kind": "choice",
+        "values": [
+          3
+        ]
+      },
+      "predictor_patience": {
+        "kind": "choice",
+        "values": [
+          2
+        ]
+      }
+    },
+    "sgformer": {
+      "predictor_max_epochs": {
+        "kind": "choice",
+        "values": [
+          3
+        ]
+      },
+      "predictor_patience": {
+        "kind": "choice",
+        "values": [
+          2
+        ]
+      }
+    },
+    "nodeformer": {
+      "predictor_max_epochs": {
+        "kind": "choice",
+        "values": [
+          3
+        ]
+      },
+      "predictor_patience": {
+        "kind": "choice",
+        "values": [
+          2
+        ]
+      }
+    },
+    "polynormer": {
+      "predictor_max_epochs": {
+        "kind": "choice",
+        "values": [
+          3
+        ]
+      },
+      "predictor_patience": {
+        "kind": "choice",
+        "values": [
+          2
+        ]
+      },
+      "polynormer_local_epochs": {
+        "kind": "choice",
+        "values": [
+          1
+        ]
+      }
+    },
+    "nagphormer": {}
+  }
+}

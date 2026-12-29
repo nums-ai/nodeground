@@ -1,0 +1,485 @@
+{
+  "source": {
+    "repo_id": "nums-ai/nodeground",
+    "revision": "13b643eb214fbd8f8a78ded717068e22d1650eec",
+    "path": "experiment_results/v1",
+    "manifest_sha256": "d41a837c9aaa172b72121296212bfa5190b2f03088602059f364804a173e92ee"
+  },
+  "schema_version": "nodeground.package.v1",
+  "manifest_keys": [
+    "experiment_id",
+    "files",
+    "metadata",
+    "request",
+    "request_sha256",
+    "schema_version",
+    "status"
+  ],
+  "request_keys": [
+    "scope",
+    "search_budgets"
+  ],
+  "scope_keys": [
+    "datasets",
+    "indices",
+    "methods",
+    "ratios",
+    "variants"
+  ],
+  "tables": {
+    "results.parquet": [
+      {
+        "name": "experiment_id",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "method",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "display_name",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "family",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "dataset",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "label_ratio",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "index",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "seed",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "source",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "task_type",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "failure_reason",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "variant",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "selected_trial_id",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "accuracy_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "accuracy_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "accuracy_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "macro_f1_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "macro_f1_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "macro_f1_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "cross_entropy_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "cross_entropy_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "cross_entropy_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "auroc_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "auroc_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "auroc_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "class1_precision_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "class1_precision_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "class1_precision_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "binary_cross_entropy_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "binary_cross_entropy_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "binary_cross_entropy_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "fit_seconds",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "prediction_seconds",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "workflow_seconds",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "fit_gpu_memory_bytes",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "prediction_gpu_memory_bytes",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "num_parameters",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "gpu_memory_applicable",
+        "type": "bool",
+        "nullable": true,
+        "pandas_dtype": "boolean"
+      },
+      {
+        "name": "selection_metric",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "selection_mode",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "hyperparameters_json",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ],
+    "trials.parquet": [
+      {
+        "name": "experiment_id",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "method",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "display_name",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "family",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "dataset",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "label_ratio",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "index",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "seed",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "source",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "task_type",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "trial_id",
+        "type": "int64",
+        "nullable": true,
+        "pandas_dtype": "Int64"
+      },
+      {
+        "name": "selected",
+        "type": "bool",
+        "nullable": true,
+        "pandas_dtype": "boolean"
+      },
+      {
+        "name": "accuracy_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "accuracy_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "accuracy_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "macro_f1_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "macro_f1_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "macro_f1_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "cross_entropy_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "cross_entropy_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "cross_entropy_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "auroc_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "auroc_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "auroc_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "class1_precision_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "class1_precision_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "class1_precision_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "binary_cross_entropy_train",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "binary_cross_entropy_validation",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "binary_cross_entropy_test",
+        "type": "double",
+        "nullable": true,
+        "pandas_dtype": "float64"
+      },
+      {
+        "name": "selection_metric",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "selection_mode",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      },
+      {
+        "name": "hyperparameters_json",
+        "type": "string",
+        "nullable": true,
+        "pandas_dtype": "string"
+      }
+    ]
+  }
+}

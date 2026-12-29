@@ -1,0 +1,47 @@
+{
+  "version": "results-v1",
+  "schema": "nodeground.package.v1",
+  "source_sha256": "37792fcc1dbf85dfa6d7d60049b27e410c66f9ef4e05b618b6deaa6636e9562c",
+  "sha256": "37792fcc1dbf85dfa6d7d60049b27e410c66f9ef4e05b618b6deaa6636e9562c",
+  "rows": 18360,
+  "description": "Run-level observations with standard fit, prediction and workflow timing fields. Missing results remain missing; comparison applies the declared GCN Default policy.",
+  "files": {
+    "results.parquet": {
+      "sha256": "37792fcc1dbf85dfa6d7d60049b27e410c66f9ef4e05b618b6deaa6636e9562c",
+      "role": "observations"
+    },
+    "protocol.json": {
+      "sha256": "00960ff85292d5e8de0250fceb7ec5a1ac5005fbcc10a732e43fe85343f0a15e",
+      "role": "analysis-contract"
+    },
+    "dataset_statistics.csv": {
+      "sha256": "873f4d826b263c7b7f5aa1692d5e05bbb61b73f09ec5e0de8648237064f212bc",
+      "role": "fixed-descriptors"
+    },
+    "graph_structure_statistics.csv": {
+      "sha256": "c84243e536672e2589dc000957bcb907b1b87eb30d392dff09fe7851ce680ae0",
+      "role": "fixed-descriptors"
+    },
+    "alignment_statistics.csv": {
+      "sha256": "216d3c552dc7b68c1616a026e9756acecd152949dfbd136cfe1e3d8a09ab7c04",
+      "role": "fixed-descriptors"
+    },
+    "analysis-v1.json": {
+      "sha256": "64bb3bbf961d01990a0c03cbcfe225eda8dbd6b56f6c1b1b4b5be6536040fac6",
+      "role": "versioned-analysis-policy"
+    }
+  },
+  "source": {
+    "repo_id": "nums-ai/nodeground",
+    "revision": "13b643eb214fbd8f8a78ded717068e22d1650eec",
+    "path": "experiment_results/v1/results.parquet",
+    "transformation": "Use the same standard results.parquet as the HF result cache.",
+    "schema": "nodeground.package.v1"
+  },
+  "fixed_descriptor_source": {
+    "repo_id": "nums-ai/nodeground",
+    "revision": "8e08de96cd86c5bd3fc0ba1888b1c46131bfd9a1",
+    "path": "paper_artifacts/v1/paper/figures/data",
+    "role": "Fixed descriptors. For actor, the bundled application_domain follows the Web group (Web/knowledge) in data/groups.py instead of the archived Social/crowdsourcing label."
+  }
+}

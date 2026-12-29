@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="205" viewBox="0 0 600 410" role="img" aria-labelledby="name">
+  <title id="name">NodeGround — Node Classification Benchmark</title>
+  <style>
+    .brand { fill: #111418 }
+    .subtitle { fill: #565e68 }
+    @media (prefers-color-scheme: dark) {
+      .brand { fill: #f0f6fc }
+      .subtitle { fill: #b7c0ca }
+    }
+  </style>
+  <g class="brand">
+    <path d="M166 166h42v73h-42z M223 109h41v130h-41z M279 69h42v170h-42z M336 134h41v105h-41z M392 166h42v73h-42z"/>
+    <circle cx="187" cy="134" r="21" fill="#386fff"/>
+    <circle cx="300" cy="38" r="21" fill="#ef7042"/>
+    <circle cx="356" cy="103" r="21" fill="#c1bfc1"/>
+    <circle cx="413" cy="134" r="21" fill="#20a23c"/>
+    <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+      <text x="300" y="328" font-size="64" font-weight="700" letter-spacing="-1.5">NodeGround</text>
+      <text x="300" y="382" font-size="31" class="subtitle">Node Classification Benchmark</text>
+    </g>
+  </g>
+</svg>

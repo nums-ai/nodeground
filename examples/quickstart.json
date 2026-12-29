@@ -1,0 +1,6 @@
+{
+  "common": {"predictor_max_epochs": 3, "predictor_patience": 2},
+  "search_spaces": {
+    "gcn": {"predictor_max_epochs": {"kind": "choice", "values": [3]}, "predictor_patience": {"kind": "choice", "values": [2]}}
+  }
+}

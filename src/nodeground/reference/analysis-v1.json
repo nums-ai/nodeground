@@ -1,0 +1,29 @@
+{
+  "id": "nodeground.analysis.v1",
+  "frozen_input_protocol": "nodeground.computational.protocol.v1",
+  "resource_reference_pool_id": "nodeground.resources.reference32.v1",
+  "performance": "Matched GCN Default replaces failed scores and declared pretraining overlaps; replacement rates remain visible.",
+  "costs": "Matched GCN Default replaces paired fit/prediction/workflow times for failed runs and declared pretraining overlaps. Applicable CUDA peaks use the same matched replacement; verified historical missing fit peaks also use matched GCN peaks. Raw measurements and reasons remain visible.",
+  "resource_coverage": "Every selected index and dataset must have observed or explicitly matched-GCN effective costs. The same complete fixed reference pool is shared by every compared configuration.",
+  "pareto": "Include complete effective performance/workflow costs and defined fixed-pool MRO, including declared GCN replacements. Preserve raw failures, success rates and score/cost replacement rates; record exclusions if coverage remains incomplete.",
+  "historical_memory_omission": {
+    "results_sha256": "37792fcc1dbf85dfa6d7d60049b27e410c66f9ef4e05b618b6deaa6636e9562c",
+    "methods": [
+      "graphpfn",
+      "g2tfm"
+    ],
+    "phase": "fit",
+    "observed_value": 0,
+    "reason": "The frozen result release omitted child-process CUDA peaks for these zero-valued fit observations. Native/custom zero measurements are not reclassified."
+  },
+  "workflow_memory": "Maximum of applicable effective phase peaks after declared GCN replacement. Preserve original per-phase measurement status and imputation reason/source. Unresolved applicable phases leave workflow memory unavailable.",
+  "timing": "End-to-end benchmark workflow, including model-specific preparation, search and final prediction; not repeated-query inference latency.",
+  "reproduction": "Reports reaggregate saved model observations. Model execution uses the frozen benchmark inputs and documented settings; exact rerun equality has not been established for every historical cell.",
+  "aggregation": {
+    "index_reducer": "Median complete effective resource costs across selected indices; performance ranks each index before averaging.",
+    "reference_policy": "nodeground.resources.reference32.v1: complete eligible effective reference costs after declared matched-GCN replacement, shared across configurations.",
+    "dataset_reducer": "Equal dataset-entry weights for performance; complete selected dataset scope for resource medians and mean log2 overhead.",
+    "zero_resource_policy": "Valid measured zero remains zero; log overhead requires positive costs/reference. Verified historical omitted peaks receive explicit matched-GCN replacement.",
+    "incomplete_cell_policy": "Retain raw observations and failures. Fill only declared matched-GCN cases; no successful-subset aggregation or adaptive reference pool."
+  }
+}

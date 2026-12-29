@@ -1,0 +1,94 @@
+{
+  "repo_id": "Graph-COM/Text-Attributed-Graphs",
+  "revision": "c9fc08d286d11f164ea8cb61ded3179d23037f05",
+  "files": {
+    "bookchild/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 944641364,
+      "sha256": "a12fa5c93737ed372415243bfe1a09ea89e3159fae4587468f7be40bbbc6d469"
+    },
+    "bookchild/processed_data.pt": {
+      "size_bytes": 144533914,
+      "sha256": "37f19ec8a0940fb9cb9c6ef9943a94128f3ae5591eef2eb453025635a3411a62"
+    },
+    "bookhis/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 510580052,
+      "sha256": "3bfc7673cba88951e4295d64477f5f6f91bbb8adf07abb60b10ec01acbf6c562"
+    },
+    "bookhis/processed_data.pt": {
+      "size_bytes": 70408858,
+      "sha256": "9c6844c53a7bc4a69c3419621a9d99907a096ad20271c43635be84e5f5aedc58"
+    },
+    "citeseer/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 39150932,
+      "sha256": "f24e16c55f802e2fb08a854c359f6b6ae9a3fa635d97265258134a8c71d4ad7f"
+    },
+    "citeseer/processed_data.pt": {
+      "size_bytes": 13351146,
+      "sha256": "b40543411ddcdb63c952a64604001cc90b5058620290b359f0ee16442b3d527a"
+    },
+    "cora/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 33277268,
+      "sha256": "aed8067b84eaa0f77ef6afe60add0b28ee56cc3130a7f1f7d0caa2ff0667e3f2"
+    },
+    "cora/processed_data.pt": {
+      "size_bytes": 20767310,
+      "sha256": "58effe764f4f0a15363d2b168445c2c66dc81220e51621d74156f7139d8ee2ad"
+    },
+    "cornell/Cornell.csv": {
+      "size_bytes": 406640,
+      "sha256": "9df54de8059186c5a374e8dd56076f8f3422658ad48316aba684d8ffe45b95fb"
+    },
+    "cornell/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 2348372,
+      "sha256": "6a755050eb533637e8f353e43883d15f96cf49639dc05b10e3e2edd0f16077bf"
+    },
+    "pubmed/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 242283860,
+      "sha256": "683583c3bcdfa4388ae46e2dcd687134215ecf2e7757d3502772c1026d502c93"
+    },
+    "pubmed/processed_data.pt": {
+      "size_bytes": 106513102,
+      "sha256": "10294c852137b76a5fa37303e244ff40d4a86a3823f0a847049bb170b74eb0e1"
+    },
+    "sportsfit/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 2126501204,
+      "sha256": "7711e06cf3e90a6fc2ffebd99fe29ae3dd7bb7a5b09a5c3f21fc64fb5a325979"
+    },
+    "sportsfit/processed_data.pt": {
+      "size_bytes": 297669786,
+      "sha256": "c65da1fcea7fd189a3dc972bb567a6d01eb814d98ce76b72f39ddaab9b8b4812"
+    },
+    "texas/Texas.csv": {
+      "size_bytes": 291962,
+      "sha256": "4769410dd18a93bf0dcda643f01061a388466130232d5d458d8669b2cf06d2a6"
+    },
+    "texas/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 2299220,
+      "sha256": "489f169a290c353884360f869d9cea8f5fe1e605ddfc1458c70c774e86339955"
+    },
+    "washington/Washington.csv": {
+      "size_bytes": 384709,
+      "sha256": "85c7ac53ff8e11c83e2d4b64f557b72233e3184ae5429056c64e4ce7a6c9b143"
+    },
+    "washington/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 2815316,
+      "sha256": "3a52243ed0b519eaf308dd85eaf09faffb34ad985b771902bf67d922529895e5"
+    },
+    "wikics/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 143783252,
+      "sha256": "9ae79e29bea08da16ac2b380aea0ae9a43a14e18c0e39119b87d0cdb4137e9fa"
+    },
+    "wikics/processed_data.pt": {
+      "size_bytes": 39760866,
+      "sha256": "3b1c5a904c1514d5f1407a5c2e07d0c2a5df818c11e4f2fca975569c6ab0d480"
+    },
+    "wisconsin/Wisconsin.csv": {
+      "size_bytes": 579481,
+      "sha256": "49f2d7bfe9449dde2d9c583bc8a642f300b2b3de73e10e409d20cd742a5d85a8"
+    },
+    "wisconsin/llmgpt_text-embedding-3-large_x.pt": {
+      "size_bytes": 3257684,
+      "sha256": "10fb67ab112f78831c2628b6eac155c947372b8cafd12c5db987e537df8c39dd"
+    }
+  }
+}

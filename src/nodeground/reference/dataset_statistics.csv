@@ -1,0 +1,52 @@
+dataset,source_family,application_domain,feature_representation,target_cardinality,num_nodes,num_features,num_classes,num_labeled_nodes,normalized_label_entropy,class_imbalance_ratio
+actor,Heteroph.,Web/knowledge,Binary-like,3--10 classes,7600,932,5,7600,0.9774272664,2.303634232
+amazon_computer,PyG,Commerce/reviews,Binary-like,3--10 classes,13752,767,10,13752,0.8127953844,17.72508591
+amazon_photo,PyG,Commerce/reviews,Binary-like,3--10 classes,7650,745,8,7650,0.9260562117,5.864048338
+amazon_ratings,Heteroph.,Commerce/reviews,Dense cont.,3--10 classes,24492,300,5,24492,0.8767516019,8.49198869
+amherst41,LINKX,Social/crowdsourcing,Binary-like,Binary,2235,1193,2,2032,0.9999993012,1.001970443
+artnet-exp,G-Land,Social/crowdsourcing,Mixed/sparse,Binary,50405,75,2,50405,0.4690270373,8.999008133
+blogcatalog,PyG,Social/crowdsourcing,Binary-like,3--10 classes,5196,8189,6,5196,0.9992389983,1.185328185
+chameleon,Heteroph.,Web/knowledge,Binary-like,3--10 classes,890,2325,5,890,0.9835610131,1.805970149
+citation_citeseer,PyG,Scholarly/citation,Binary-like,3--10 classes,4230,602,6,4230,0.9952357031,1.489247312
+citeseer,PyG,Scholarly/citation,Binary-like,3--10 classes,3327,3703,6,3327,0.9785352808,2.65530303
+city-reviews,G-Land,Commerce/reviews,Mixed/sparse,Binary,148801,204,2,138879,0.5319120471,7.272023349
+coauthor_cs,PyG,Scholarly/citation,Binary-like,>10 classes,18333,6805,15,18333,0.8894605774,35.05084746
+coauthor_physics,PyG,Scholarly/citation,Binary-like,3--10 classes,34493,8415,5,34493,0.8446513313,6.329822012
+cora,PyG,Scholarly/citation,Binary-like,3--10 classes,2708,1433,7,2708,0.9410077115,4.544444444
+cora_ml,PyG,Scholarly/citation,Binary-like,3--10 classes,2995,2879,7,2995,0.9521229903,4.440414508
+cornell,Heteroph.,Web/knowledge,Binary-like,3--10 classes,183,1703,5,183,0.8800368874,5.125
+cornell5,LINKX,Social/crowdsourcing,Binary-like,Binary,18660,4735,2,16822,0.9992231353,1.067854948
+dblp,PyG,Scholarly/citation,Binary-like,3--10 classes,17716,1639,4,17716,0.8847468161,3.995963673
+deezer,MUSAE,Social/crowdsourcing,Dense cont.,Binary,28281,128,2,28281,0.9907157997,1.255622906
+elliptic_bitcoin,PyG,Finance,Dense cont.,Binary,203769,165,2,46564,0.4613656418,9.24510451
+facebook_large,MUSAE,Social/crowdsourcing,Binary-like,3--10 classes,22470,4714,4,22470,0.9760102418,2.067929065
+flickr,PyG,Social/crowdsourcing,Mixed/sparse,3--10 classes,89250,500,7,89250,0.8116252613,10.84190859
+full_cora,PyG,Scholarly/citation,Binary-like,>10 classes,19793,8710,70,19793,0.9425677765,61.86666667
+genius,LINKX,Social/crowdsourcing,Mixed/sparse,Binary,421961,12,2,421961,0.7218228594,4.001315634
+johnshopkins55,LINKX,Social/crowdsourcing,Binary-like,Binary,5180,2406,2,4762,0.993375378,1.211797492
+la,CityNet,Transportation,Mixed/sparse,3--10 classes,240587,37,10,240587,0.9999999997,1.000124709
+lastfm_asia,MUSAE,Social/crowdsourcing,Binary-like,>10 classes,7624,7842,18,7624,0.8206021658,98.25
+london,CityNet,Transportation,Mixed/sparse,3--10 classes,568795,37,10,568795,0.9999999998,1.000087912
+ogbn_arxiv,OGB,Scholarly/citation,Dense cont.,>10 classes,169343,128,40,169343,0.8108986622,942.1034483
+paris,CityNet,Transportation,Mixed/sparse,3--10 classes,114127,37,10,114127,0.9999999986,1.000262927
+penn94,LINKX,Social/crowdsourcing,Binary-like,Binary,41554,4814,2,38815,0.9979771109,1.111806311
+pubmed,PyG,Scholarly/citation,Mixed/sparse,3--10 classes,19717,500,3,19717,0.9651249286,1.919327321
+reed98,LINKX,Social/crowdsourcing,Binary-like,Binary,962,745,2,865,0.9801947663,1.396121884
+shanghai,CityNet,Transportation,Mixed/sparse,3--10 classes,183917,37,10,183917,0.9999999995,1.000163141
+squirrel,Heteroph.,Web/knowledge,Binary-like,3--10 classes,2223,2089,5,2223,0.9502156134,3.244635193
+tag_bookchild,TAG,Commerce/reviews,Dense cont.,>10 classes,76875,3072,24,76875,0.7493408571,304.6790123
+tag_bookhis,TAG,Commerce/reviews,Dense cont.,>10 classes,41551,3072,12,41551,0.55015857,5842
+tag_citeseer,TAG,Scholarly/citation,Dense cont.,3--10 classes,3186,3072,6,3186,0.9707403186,3.360576923
+tag_cora,TAG,Scholarly/citation,Dense cont.,3--10 classes,2708,3072,7,2708,0.9410077115,4.544444444
+tag_cornell,TAG,Web/knowledge,Dense cont.,3--10 classes,191,3072,5,191,0.8855015904,4.882352941
+tag_pubmed,TAG,Scholarly/citation,Dense cont.,3--10 classes,19717,3072,3,19717,0.9651249286,1.919327321
+tag_sportsfit,TAG,Commerce/reviews,Dense cont.,>10 classes,173055,3072,13,173055,0.7751254926,137.905303
+tag_texas,TAG,Web/knowledge,Dense cont.,3--10 classes,187,3072,4,186,0.8386062159,5.722222222
+tag_washington,TAG,Web/knowledge,Dense cont.,3--10 classes,229,3072,5,229,0.8161003579,11.77777778
+tag_wikics,TAG,Web/knowledge,Dense cont.,3--10 classes,11701,3072,10,11701,0.9047375127,9.081355932
+tag_wisconsin,TAG,Web/knowledge,Dense cont.,3--10 classes,265,3072,5,265,0.8157919849,12.2
+texas,Heteroph.,Web/knowledge,Binary-like,3--10 classes,183,1703,4,182,0.8384859641,5.611111111
+tolokers-2,G-Land,Social/crowdsourcing,Mixed/sparse,Binary,11758,19,2,11758,0.756930428,3.58222915
+wiki,PyG,Web/knowledge,Mixed/sparse,>10 classes,2405,4973,17,2405,0.878919768,45.11111111
+wiki_cs,PyG,Web/knowledge,Dense cont.,3--10 classes,11701,300,10,11701,0.9047375127,9.081355932
+wisconsin,Heteroph.,Web/knowledge,Binary-like,3--10 classes,251,1703,5,251,0.8136488998,11.8

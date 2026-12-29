@@ -1,0 +1,176 @@
+{
+  "schema_version": "nodeground.computational.protocol.v1",
+  "name": "nodeground-computational-v1",
+  "description": "Thirty-six evaluated configurations with a frozen 32-configuration reference pool for raw computational resources and relative overheads.",
+  "hardware_cohort": "h200-nodeground-2026",
+  "result_interpretation": {
+    "release_id": "results-v1",
+    "repository": "nums-ai/nodeground",
+    "revision": "13b643eb214fbd8f8a78ded717068e22d1650eec",
+    "results_sha256": "37792fcc1dbf85dfa6d7d60049b27e410c66f9ef4e05b618b6deaa6636e9562c",
+    "analysis_authority": "Published results-v1 raw observations are authoritative.",
+    "score_source": "Published final result metrics; selected-trial metrics remain separate search observations.",
+    "resource_source": "Stored fit_seconds, prediction_seconds, workflow_seconds and allocated CUDA memory observations; no reconstruction from trial scores or candidate timing totals.",
+    "workflow_time": "Stored workflow_seconds equals fit_seconds + prediction_seconds, validated per run before the five-index median.",
+    "workflow_memory": "Maximum of applicable stored fit and prediction peaks, computed per run before the five-index median.",
+    "measurement_scope": "The HF result cache and public implementations use shared method/variant scopes: supervised default records candidate training/validation and evaluation; tuned and canonical rows record fit/search and one final prediction procedure.",
+    "reproduction_scope": "Rebuild analysis from frozen observations without model execution; this does not assert that current model code reproduces historical runs.",
+    "trials_sha256": "fb95dbacbd1c2bdfbb53eb6249267e14bcce4d090cd7297ec62924ea62a07ddf",
+    "memory_zero_policy": "Retain reported zeros as observations; they do not prove complete process coverage and are never replaced solely because they are zero.",
+    "package_schema": "nodeground.package.v1"
+  },
+  "indices": [0, 1, 2, 3, 4],
+  "ratios": [
+    {
+      "name": "low-label",
+      "ratio_tag": "tr0.10_va0.10_te0.80",
+      "train_ratio": 0.1,
+      "val_ratio": 0.1,
+      "test_ratio": 0.8
+    },
+    {
+      "name": "high-label",
+      "ratio_tag": "tr0.50_va0.25_te0.25",
+      "train_ratio": 0.5,
+      "val_ratio": 0.25,
+      "test_ratio": 0.25
+    }
+  ],
+  "datasets": [
+    "actor", "amazon_computer", "amazon_photo", "amazon_ratings", "amherst41",
+    "artnet-exp", "blogcatalog", "chameleon", "citation_citeseer", "citeseer",
+    "city-reviews", "coauthor_cs", "coauthor_physics", "cora", "cora_ml",
+    "cornell", "cornell5", "dblp", "deezer", "elliptic_bitcoin", "facebook_large",
+    "flickr", "full_cora", "genius", "johnshopkins55", "la", "lastfm_asia",
+    "london", "ogbn_arxiv", "paris", "penn94", "pubmed", "reed98", "shanghai",
+    "squirrel", "tag_bookchild", "tag_bookhis", "tag_citeseer", "tag_cora",
+    "tag_cornell", "tag_pubmed", "tag_sportsfit", "tag_texas", "tag_washington",
+    "tag_wikics", "tag_wisconsin", "texas", "tolokers-2", "wiki", "wiki_cs",
+    "wisconsin"
+  ],
+  "configurations": [
+    {"id": "supervised/appnp/default", "family": "supervised", "method": "appnp", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/appnp/hp_tuned", "family": "supervised", "method": "appnp", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gat/default", "family": "supervised", "method": "gat", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gat/hp_tuned", "family": "supervised", "method": "gat", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gatv2/default", "family": "supervised", "method": "gatv2", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gatv2/hp_tuned", "family": "supervised", "method": "gatv2", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gcn/default", "family": "supervised", "method": "gcn", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gcn/hp_tuned", "family": "supervised", "method": "gcn", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gcn2/default", "family": "supervised", "method": "gcn2", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gcn2/hp_tuned", "family": "supervised", "method": "gcn2", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gprgnn/default", "family": "supervised", "method": "gprgnn", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/gprgnn/hp_tuned", "family": "supervised", "method": "gprgnn", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/graphsage/default", "family": "supervised", "method": "graphsage", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/graphsage/hp_tuned", "family": "supervised", "method": "graphsage", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/mlp/default", "family": "supervised", "method": "mlp", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/mlp/hp_tuned", "family": "supervised", "method": "mlp", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/nagphormer/default", "family": "supervised", "method": "nagphormer", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/nagphormer/hp_tuned", "family": "supervised", "method": "nagphormer", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/nodeformer/default", "family": "supervised", "method": "nodeformer", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/nodeformer/hp_tuned", "family": "supervised", "method": "nodeformer", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/polynormer/default", "family": "supervised", "method": "polynormer", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/polynormer/hp_tuned", "family": "supervised", "method": "polynormer", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/sgc/default", "family": "supervised", "method": "sgc", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/sgc/hp_tuned", "family": "supervised", "method": "sgc", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/sgformer/default", "family": "supervised", "method": "sgformer", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/sgformer/hp_tuned", "family": "supervised", "method": "sgformer", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/fagcn/default", "family": "supervised", "method": "fagcn", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/fagcn/hp_tuned", "family": "supervised", "method": "fagcn", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/linkx/default", "family": "supervised", "method": "linkx", "variant": "default", "fit_time_resource": "fit_seconds"},
+    {"id": "supervised/linkx/hp_tuned", "family": "supervised", "method": "linkx", "variant": "hp_tuned", "fit_time_resource": "fit_seconds"},
+    {"id": "foundation/g2tfm/canonical", "family": "foundation", "method": "g2tfm", "variant": "canonical", "fit_time_resource": "fit_seconds"},
+    {"id": "foundation/graphany_arxiv/canonical", "family": "foundation", "method": "graphany_arxiv", "variant": "canonical", "fit_time_resource": "fit_seconds"},
+    {"id": "foundation/graphpfn/canonical", "family": "foundation", "method": "graphpfn", "variant": "canonical", "fit_time_resource": "fit_seconds"},
+    {"id": "foundation/gvt/canonical", "family": "foundation", "method": "gvt", "variant": "canonical", "fit_time_resource": "fit_seconds"},
+    {"id": "foundation/node4all/canonical", "family": "foundation", "method": "node4all", "variant": "canonical", "fit_time_resource": "fit_seconds"},
+    {"id": "foundation/nodepfn/canonical", "family": "foundation", "method": "nodepfn", "variant": "canonical", "fit_time_resource": "fit_seconds"}
+  ],
+  "reference_configuration_ids": [
+    "supervised/appnp/default",
+    "supervised/appnp/hp_tuned",
+    "supervised/gat/default",
+    "supervised/gat/hp_tuned",
+    "supervised/gatv2/default",
+    "supervised/gatv2/hp_tuned",
+    "supervised/gcn/default",
+    "supervised/gcn/hp_tuned",
+    "supervised/gcn2/default",
+    "supervised/gcn2/hp_tuned",
+    "supervised/gprgnn/default",
+    "supervised/gprgnn/hp_tuned",
+    "supervised/graphsage/default",
+    "supervised/graphsage/hp_tuned",
+    "supervised/mlp/default",
+    "supervised/mlp/hp_tuned",
+    "supervised/nagphormer/default",
+    "supervised/nagphormer/hp_tuned",
+    "supervised/nodeformer/default",
+    "supervised/nodeformer/hp_tuned",
+    "supervised/polynormer/default",
+    "supervised/polynormer/hp_tuned",
+    "supervised/sgc/default",
+    "supervised/sgc/hp_tuned",
+    "supervised/sgformer/default",
+    "supervised/sgformer/hp_tuned",
+    "foundation/g2tfm/canonical",
+    "foundation/graphany_arxiv/canonical",
+    "foundation/graphpfn/canonical",
+    "foundation/gvt/canonical",
+    "foundation/node4all/canonical",
+    "foundation/nodepfn/canonical"
+  ],
+  "resources": {
+    "fit_seconds": {
+      "unit": "seconds",
+      "semantics": "Stored fit phase for the method and variant; supervised default covers candidate training/validation, tuned and canonical cover the complete fit procedure."
+    },
+    "prediction_seconds": {
+      "unit": "seconds",
+      "semantics": "Stored final prediction phase; may include repeated preprocessing and model loading. Candidate evaluation timing is not added."
+    },
+    "workflow_seconds": {
+      "unit": "seconds",
+      "semantics": "Stored per-run fit_seconds + prediction_seconds; result writing and runner final metrics are outside the two phase timers."
+    },
+    "fit_peak_memory": {
+      "unit": "bytes",
+      "semantics": "Stored fit_gpu_memory_bytes: allocated CUDA memory reported for fit/search. Complete parent/child process coverage is not inferred from the numeric value.",
+      "ineligible_configurations": ["foundation/graphany_arxiv/canonical"],
+      "ineligibility_reason": "GraphAny fit is CPU-only, so CUDA fit memory is structurally not applicable rather than zero cost."
+    },
+    "prediction_peak_memory": {
+      "unit": "bytes",
+      "semantics": "Stored prediction_gpu_memory_bytes: allocated CUDA memory reported for final prediction, not total device memory."
+    }
+  },
+  "status_values": [
+    "ok", "not_applicable", "not_attempted", "oom", "cuda_failure",
+    "runtime_failure", "interrupted", "requires_remeasurement"
+  ],
+  "aggregation": {
+    "indices_by_mode": {
+      "lite": [
+        0
+      ],
+      "full": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "index_reducer": "median for resource costs; see score_rank_policy for performance",
+    "mro_dataset_mask": "datasets",
+    "reference_policy": "fixed resource-eligible configuration pool after matched-run GCN Default replacement",
+    "incomplete_cell_policy": "no resource median or overhead for incomplete applicable indices",
+    "zero_resource_policy": "retain reported zero; log2 overhead is undefined for zero cost or a zero reference",
+    "score_rank_policy": "Rank each index first, then average equally by dataset. Metric/subgroup plots and pairwise matrix compare index-mean scores."
+  },
+  "scale_bins": {
+    "N": [[100, 1000], [1000, 10000], [10000, 100000], [100000, 1000000]],
+    "E": [[100, 1000], [1000, 10000], [10000, 100000], [100000, 1000000], [1000000, 10000000], [10000000, 100000000]],
+    "F": [[1, 10], [10, 100], [100, 1000], [1000, 10000]]
+  }
+}

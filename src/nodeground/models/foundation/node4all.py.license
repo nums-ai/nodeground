@@ -1,0 +1,4 @@
+SPDX-License-Identifier: Apache-2.0
+
+Adapted for NodeGround's evaluation workflow. See THIRD_PARTY_NOTICES.md
+for the Node4All source license and pretrained checkpoint grant.

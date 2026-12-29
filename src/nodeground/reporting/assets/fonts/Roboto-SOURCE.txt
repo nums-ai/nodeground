@@ -1,0 +1,4 @@
+Source: https://github.com/googlefonts/roboto-3-classic/releases/tag/v3.016
+Archive: Roboto_v3.016.zip
+Files: hinted/static/Roboto-{Regular,Medium,Bold,Italic,BoldItalic}.ttf
+Unmodified upstream fonts. License: OFL.txt at tag v3.016, included as Roboto-LICENSE.txt.
