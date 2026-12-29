@@ -1,7 +1,8 @@
 # Maintain the leaderboard
 
 [Start the local leaderboard](../README.md#preview-locally) to inspect the bundled results.
-When enabled, the [leaderboard workflow](../../.github/workflows/leaderboard.yml) checks the static build on pull requests and pushes to `main` that change the leaderboard.
+The [leaderboard workflow](../../.github/workflows/leaderboard.yml) checks changes on pull requests. On `main`, it publishes the verified static files to [GitHub Pages](https://nums-ai.github.io/nodeground/) when the leaderboard or its workflow changes.
+
 
 ## Rebuild the snapshot
 

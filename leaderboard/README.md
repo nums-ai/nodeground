@@ -1,6 +1,6 @@
 # NodeGround leaderboard
 
-Compare 36 configurations of 21 methods across 51 dataset entries using the saved results in this repository.
+[Open the leaderboard](https://nums-ai.github.io/nodeground/) to compare 36 configurations of 21 methods across 51 dataset entries using the saved results in this repository.
 
 ## Preview locally
 
