@@ -43,10 +43,6 @@ For a full run, [supply the Deezer NPZ](docs/datasets.md#deezer-europe). Use `--
 }
 ```
 
-## Contributors
-
-[Jinmo Lee](https://github.com/morcellinus) · [Dooho Lee](https://github.com/dooho00) · [Minho Jeong](https://github.com/Chessjeong)
-
 ## License
 
 NodeGround is licensed under [Apache 2.0](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) for model, dataset and checkpoint terms, and [reuse guidance](src/nodeground/reference/README.md#reusing-results-and-statistics) for results and statistics.
