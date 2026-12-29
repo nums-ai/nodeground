@@ -2,7 +2,7 @@
 
 ## Getting started
 
-[View the local leaderboard](../leaderboard/README.md#preview-locally) with Python, [export saved results](getting-started.md#export-the-baseline-without-running-models) or [run GCN on Cora](getting-started.md).
+[View the leaderboard](https://nums-ai.github.io/nodeground/), [export saved results](getting-started.md#export-the-baseline-without-running-models) or [run GCN on Cora](getting-started.md).
 
 ## Running experiments
 

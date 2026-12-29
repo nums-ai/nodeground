@@ -2,7 +2,7 @@
 
 [Documentation](README.md) · [Evaluation methodology](analysis-contract.md) · [How runtime is measured](timing-fields.md)
 
-[View the local leaderboard](../leaderboard/README.md#preview-locally), [export the baseline](getting-started.md#export-the-baseline-without-running-models) or [compare a local run](#select-inputs-and-scope).
+[View the leaderboard](https://nums-ai.github.io/nodeground/), [export the baseline](getting-started.md#export-the-baseline-without-running-models) or [compare a local run](#select-inputs-and-scope).
 
 ## Default output
 
@@ -120,5 +120,5 @@ Subgroup figures need at least two datasets in a group. Radar excludes feature a
 Check `report.json` for omitted figures. If a rank differs from the leaderboard, check [how each figure aggregates splits](analysis-contract.md#report-figures).
 
 `--details` also exports numeric tables for requested radar and pairwise figures.
-To compare two to four baseline configurations, start the [local leaderboard](../leaderboard/README.md#preview-locally), open **Compare** and select the configurations.
+To compare two to four baseline configurations, open the [leaderboard](https://nums-ai.github.io/nodeground/), choose **Compare** and select the configurations.
 You can [verify the report files](manage-results.md#verify-saved-outputs) against `report.json`.

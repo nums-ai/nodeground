@@ -2,7 +2,7 @@
 
 [Documentation](README.md)
 
-To browse saved results, [start the local leaderboard](../leaderboard/README.md#preview-locally) from a NodeGround checkout. It needs only Python.
+Browse saved results on the [leaderboard](https://nums-ai.github.io/nodeground/) or [preview it locally](../leaderboard/README.md#preview-locally).
 For CSV exports or model runs, follow the installation steps below.
 
 ## Install
@@ -27,7 +27,7 @@ uv run nodeground report --mode lite --output artifacts/baseline
 ```
 
 The export works offline and can take several minutes. Open `artifacts/baseline/leaderboard.csv` ([column guide](read-reports.md#read-the-leaderboard)) or the PDFs in each ratio folder.
-Lite uses split 0. To match the local leaderboard defaults, export with `--mode full` and select `50-25-25` (five splits, 50% training labels).
+Lite uses split 0. To match the leaderboard defaults, export with `--mode full` and select `50-25-25` (five splits, 50% training labels).
 
 ## Run GCN and compare
 

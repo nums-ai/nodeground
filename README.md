@@ -5,18 +5,8 @@
 NodeGround compares **21 node classification methods** across [51 dataset entries](docs/datasets.md#dataset-catalog).
 The 36 configurations cover 15 supervised methods with default and tuned settings, plus six foundation models.
 
-[Paper](https://arxiv.org/abs/2609.39673) · [Leaderboard](#local-leaderboard) · [Quickstart](docs/getting-started.md) · [Docs](docs/README.md)
-
-## Local leaderboard
-
-From the repository root, run this command with Python 3.11 or 3.12.
-
-```bash
-python3 leaderboard/tools/pages.py --preview
-```
-
-Open [the leaderboard](http://127.0.0.1:9476/leaderboard/) to browse the bundled results offline.
-Press Ctrl+C to stop the server. See [preview options](leaderboard/README.md#preview-locally) for SSH and custom ports.
+<a name="local-leaderboard"></a>
+[Paper](https://arxiv.org/abs/2609.39673) · [Leaderboard](https://nums-ai.github.io/nodeground/) · [Dataset](https://huggingface.co/datasets/nums-ai/nodeground) · [Quickstart](docs/getting-started.md) · [Documentation](docs/README.md)
 
 ## Export results
 
